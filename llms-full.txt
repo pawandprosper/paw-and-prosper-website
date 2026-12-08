@@ -2,7 +2,7 @@
 
 ## About
 
-Paw & Prosper is a digital marketing consultancy specializing in SEO and AI visibility systems for animal wellness businesses. Founded by Samantha Quinones, the company works exclusively with veterinarians, pet brands, animal shelters, animal rescues, groomers, trainers, boarding/daycare facilities, and other pet service businesses.
+Paw & Prosper is a digital marketing consultancy specializing in SEO and AI visibility systems for animal wellness businesses. Founded by Samantha Quinones, the company works with veterinarians, pet brands, animal shelters, animal rescues, groomers, trainers, boarding/daycare facilities, and other pet service businesses.
 
 The company's core belief: the animal wellness industry deserves specialized marketing expertise, not generic agency work. Pet parents now search across both traditional search engines and AI assistants, and businesses that aren't visible in both places are missing clients.
 
@@ -97,7 +97,7 @@ Most animal wellness businesses are optimized for none of these, or at best one.
 
 ## Key Differentiators
 
-- Exclusively serves the animal wellness industry
+- Built for the animal wellness industry
 - Combines traditional SEO with AI visibility optimization (most agencies do one or the other)
 - Independent business working with independent businesses -- no national agency account handoffs
 - Nonprofit pricing for animal shelters, rescues, and animal welfare organizations
